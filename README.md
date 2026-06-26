@@ -55,8 +55,8 @@ sudo apt install ffmpeg
 ### 1. 克隆项目
 
 ```bash
-git clone https://github.com/<your-username>/whisper.git
-cd whisper
+git clone https://github.com/YOUR_USERNAME/whisper-transcription.git
+cd whisper-transcription
 ```
 
 ### 2. 安装并启动后端
