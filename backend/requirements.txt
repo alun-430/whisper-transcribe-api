@@ -1,0 +1,15 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+pydantic-settings==2.7.0
+httpx==0.28.1
+
+# Build tools (required on Python 3.13+)
+setuptools>=70
+wheel
+
+# PyTorch CPU — install before whisper:
+#   pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+#
+# openai-whisper 20240930 on PyPI fails on Python 3.13; use GitHub main:
+openai-whisper @ git+https://github.com/openai/whisper.git
